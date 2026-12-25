@@ -1,0 +1,6 @@
+{
+  "name": "NOVA UI",
+  "description": "The Frontend Experience Library — a modular vanilla HTML5, CSS3, and JavaScript component library, 3D showcase, and interactive sandboxed playground.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

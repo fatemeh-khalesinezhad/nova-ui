@@ -1,0 +1,98 @@
+:root {
+  /* Brand Palette */
+  --brand-midnight: #111322;
+  --brand-navy: #171A2E;
+  --brand-violet: #7765F5;
+  --brand-lavender: #B9A6FF;
+  --brand-cyan: #35D6C5;
+  --brand-cloud: #F2F0FF;
+  --brand-amber: #F2A66B;
+
+  /* Semantic Surfaces (Dark-First 60-30-10) */
+  --bg-midnight: #111322;
+  --bg-navy: #171A2E;
+  --bg-surface: #1B1F36;
+  --bg-elevated: #212642;
+  --bg-hover: #262C4D;
+  --bg-glass: rgba(23, 26, 46, 0.84);
+  --bg-code: #0D0F1B;
+
+  /* Accents */
+  --accent-violet: #7765F5;
+  --accent-violet-hover: #8978FF;
+  --accent-violet-soft: rgba(119, 101, 245, 0.14);
+  --accent-lavender: #B9A6FF;
+  --accent-cyan: #35D6C5;
+  --accent-cyan-soft: rgba(53, 214, 197, 0.12);
+  --accent-amber: #F2A66B;
+  --accent-amber-soft: rgba(242, 166, 107, 0.14);
+  --accent-danger: #F26B7A;
+  --accent-danger-soft: rgba(242, 107, 122, 0.14);
+
+  /* Text */
+  --text-primary: #F2F0FF;
+  --text-secondary: #B9B7D6;
+  --text-muted: #8886AA;
+  --text-on-accent: #FFFFFF;
+
+  /* Borders */
+  --border-subtle: rgba(185, 166, 255, 0.12);
+  --border-default: rgba(185, 166, 255, 0.18);
+  --border-strong: rgba(185, 166, 255, 0.30);
+  --border-active: rgba(53, 214, 197, 0.48);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(6, 7, 16, 0.28);
+  --shadow-md: 0 10px 30px rgba(6, 7, 16, 0.38);
+  --shadow-lg: 0 20px 54px rgba(6, 7, 16, 0.52);
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: clamp(1.75rem, 2.8vw, 2.35rem);
+  --text-hero: clamp(2.15rem, 3.6vw, 3.1rem);
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+
+  /* Motion */
+  --dur-fast: 140ms;
+  --dur-base: 190ms;
+  --dur-slow: 280ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout Dimensions */
+  --sidebar-width: 264px;
+  --sidebar-collapsed: 72px;
+  --topbar-height: 64px;
+
+  /* Z-Index Layers */
+  --z-base: 1;
+  --z-sticky: 20;
+  --z-sidebar: 40;
+  --z-backdrop: 50;
+  --z-modal: 60;
+  --z-toast: 80;
+}

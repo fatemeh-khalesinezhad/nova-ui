@@ -1,0 +1,72 @@
+[
+  {
+    "id": "buttons",
+    "name": "Buttons & Controls",
+    "navLabel": "Buttons & Controls",
+    "description": "Tactile buttons, magnetic physics, loading states, switches, checkboxes, and radio controls.",
+    "icon": "mouse-pointer"
+  },
+  {
+    "id": "forms",
+    "name": "Forms & Inputs",
+    "navLabel": "Forms & Inputs",
+    "description": "Accessible login flows, floating labels, OTP inputs, password meters, multi-step wizards, and client validation.",
+    "icon": "text-cursor"
+  },
+  {
+    "id": "cards",
+    "name": "Cards & Layouts",
+    "navLabel": "Cards & Layouts",
+    "description": "Glassmorphism surfaces, 3D tilt cards, holographic foils, expanding flex strips, spotlights, and stacked decks.",
+    "icon": "layout-grid"
+  },
+  {
+    "id": "navigation",
+    "name": "Navigation",
+    "navLabel": "Navigation",
+    "description": "Keyboard-friendly tab bars, glass headers, floating docks, circular radial menus, mega menus, and breadcrumbs.",
+    "icon": "compass"
+  },
+  {
+    "id": "animations",
+    "name": "Animations & Motion",
+    "navLabel": "Animations & Motion",
+    "description": "SVG masks, kinetic typography, liquid blobs, particle fireworks, parallax depth, and scroll reveals.",
+    "icon": "sparkles"
+  },
+  {
+    "id": "3d",
+    "name": "3D Playground",
+    "navLabel": "3D Playground",
+    "description": "Interactive CSS 3D cubes, dice, pyramids, spheres, carousels, galleries, and drag-rotatable volumes.",
+    "icon": "box"
+  },
+  {
+    "id": "interactions",
+    "name": "Interactive Effects",
+    "navLabel": "Interactive Effects",
+    "description": "Custom cursors, magnetic links, cursor trails, spotlight lenses, draggables, image distortion, and comparison sliders.",
+    "icon": "wand"
+  },
+  {
+    "id": "loaders",
+    "name": "Loaders",
+    "navLabel": "Loaders",
+    "description": "Spinners, dual rings, morphing indicators, skeletons, circular progress meters, toasts, and tooltips.",
+    "icon": "loader"
+  },
+  {
+    "id": "backgrounds",
+    "name": "Backgrounds",
+    "navLabel": "Backgrounds",
+    "description": "Animated grids, interactive Canvas particles, starfields, auroras, procedural noise, meshes, and wave fields.",
+    "icon": "layers"
+  },
+  {
+    "id": "experiments",
+    "name": "Mini Experiments",
+    "navLabel": "Mini Experiments",
+    "description": "Creative coding sandboxes including interactive flow fields, audio-reactive visualizers, spring physics, and pixel matrices.",
+    "icon": "flask"
+  }
+]

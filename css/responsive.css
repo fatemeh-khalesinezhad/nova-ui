@@ -1,0 +1,140 @@
+@media (max-width: 1180px) {
+  .detail-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .playground-shell {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-banner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .nova-shell,
+  .nova-shell.is-collapsed {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: min(296px, 84vw);
+    transform: translateX(-100%);
+    transition: transform var(--dur-base) var(--ease-out);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .nova-shell.is-mobile-open .sidebar {
+    transform: translateX(0);
+  }
+
+  .nova-shell.is-collapsed .brand-wordmark,
+  .nova-shell.is-collapsed .nav-section-label,
+  .nova-shell.is-collapsed .nav-label,
+  .nova-shell.is-collapsed .nav-count,
+  .nova-shell.is-collapsed .sidebar-foot-text {
+    display: initial;
+  }
+
+  .nova-shell.is-collapsed .nav-item {
+    justify-content: flex-start;
+    padding: 8px 10px;
+  }
+
+  .sidebar-collapse-btn {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .collections-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --topbar-height: 58px;
+  }
+
+  .topbar {
+    padding: 0 var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .breadcrumb-link,
+  .breadcrumb .meta-sep {
+    display: none;
+  }
+
+  .topbar-search-label,
+  .kbd-hint {
+    display: none;
+  }
+
+  .topbar-search-btn {
+    width: 40px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .main-viewport {
+    padding: var(--space-5) var(--space-4) var(--space-10);
+  }
+
+  .hero-banner,
+  .about-profile {
+    padding: var(--space-5);
+  }
+
+  .component-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .metrics-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-bar {
+    padding: var(--space-3);
+  }
+
+  .filter-select-wrap {
+    flex: 1 1 140px;
+  }
+
+  .preview-canvas-wrap {
+    padding: var(--space-3);
+    min-height: 300px;
+  }
+
+  .preview-frame-shell {
+    height: 300px;
+  }
+
+  .btn {
+    min-height: 44px;
+  }
+
+  .icon-btn {
+    width: 42px;
+    height: 42px;
+  }
+
+  .toast-region {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .toast-item {
+    max-width: 100%;
+  }
+}
